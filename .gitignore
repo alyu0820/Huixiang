@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vite/
+playwright-report/
+test-results/
+*.log
+*.tsbuildinfo
+.DS_Store
+
+# 本地发布包与校验清单（CI 会从源码重新构建，不需要进仓库）
+release/
+checksums.sha256
+
+# 本地交接文档（含对话原话，仅保留在本机，不公开到 GitHub）
+00-START-HERE.md
+01-需求汇总.md
+02-交接说明.md
+03-用户原话附录.md
+04-给WorkBuddy的第一句话.txt
